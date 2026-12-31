@@ -1,0 +1,40 @@
+{
+  "comment": "仅字段清单，非可运行配置；真实值必须来自本人 Route64 官方 .conf，并保存在仓库之外。",
+  "tunnels": [
+    {
+      "name": "R64-IPv4",
+      "optional": true,
+      "source_conf": "<LOCAL_PATH_TO_OWN_IPV4_CONF_OUTSIDE_REPOSITORY>",
+      "Interface": {
+        "Address": "<ASSIGNED_IPV4_CIDR>",
+        "PrivateKey": "<KEEP_LOCAL_NEVER_COMMIT>",
+        "DNS": null,
+        "MTU": null
+      },
+      "Peer": {
+        "PublicKey": "<OWN_PEER_PUBLIC_KEY>",
+        "Endpoint": "<OWN_ENDPOINT_HOST_AND_PORT>",
+        "AllowedIPs": "<FROM_OWN_CONFIG>",
+        "PresharedKey": null,
+        "PersistentKeepalive": null
+      }
+    },
+    {
+      "name": "R64-IPv6",
+      "source_conf": "<LOCAL_PATH_TO_OWN_IPV6_CONF_OUTSIDE_REPOSITORY>",
+      "Interface": {
+        "Address": "<ASSIGNED_IPV6_CIDR>",
+        "PrivateKey": "<KEEP_LOCAL_NEVER_COMMIT>",
+        "DNS": null,
+        "MTU": null
+      },
+      "Peer": {
+        "PublicKey": "<OWN_PEER_PUBLIC_KEY>",
+        "Endpoint": "<OWN_ENDPOINT_HOST_AND_PORT>",
+        "AllowedIPs": "<FROM_OWN_CONFIG>",
+        "PresharedKey": null,
+        "PersistentKeepalive": null
+      }
+    }
+  ]
+}
