@@ -1,0 +1,17 @@
+# Keep real network configuration and credentials out of this repository.
+*.conf
+*.key
+*.pem
+*.pfx
+*.yaml
+*.yml
+*.env
+.env*
+*secret*
+route64-inputs.json
+config.json
+logs/
+*.log
+*.jsonl
+private/
+local/
